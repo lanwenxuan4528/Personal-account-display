@@ -41,70 +41,35 @@
 
 ## 02 / 代表作品
 
-精选 4 条已发布作品。以下采用手机界面效果展示原始小红书截图，保留作品画面及平台互动数据。
+精选 4 条已发布作品。每条作品的**截图、互动数据与原作品链接**放在同一展示区，点击截图可进入小红书观看视频。
 
 <table>
 <tr>
-<td align="center" width="50%">
-<img src="images/work01.jpg" alt="作品01：演唱会现场记录" width="190">
-<br><strong>01 · 演唱会现场记录</strong>
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.com/o/7faZ6lq1fUc"><img src="images/work01.jpg" alt="演唱会现场记录的小红书原截图" width="205"></a>
+  <p><strong>01 · 演唱会现场记录</strong></p>
+  <p>浏览 约 1.9 万<br>点赞 3,493 · 收藏 415 · 评论 33</p>
+  <p><a href="https://xhslink.com/o/7faZ6lq1fUc"><strong>观看原作品 ↗</strong></a></p>
 </td>
-<td align="center" width="50%">
-<img src="images/work02.jpg" alt="作品02：古装角色向剪辑" width="190">
-<br><strong>02 · 古装角色向剪辑</strong>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<img src="images/work03.jpg" alt="作品03：古装角色混剪" width="190">
-<br><strong>03 · 古装角色混剪</strong>
-</td>
-<td align="center" width="50%">
-<img src="images/work04.jpg" alt="作品04：角色趣味剪辑" width="190">
-<br><strong>04 · 角色趣味剪辑</strong>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 · 演唱会现场记录**
-
-浏览约 1.9 万 · 点赞 3,493 · 收藏 415 · 评论 33
-
-<a href="https://xhslink.com/o/7faZ6lq1fUc">观看小红书原作品 ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-**02 · 古装角色向剪辑**
-
-浏览 8,574 · 点赞 1,488 · 收藏 275 · 评论 102
-
-<a href="https://xhslink.cn/o/94eevYUvD7Q">观看小红书原作品 ↗</a>
-
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.cn/o/94eevYUvD7Q"><img src="images/work02.jpg" alt="古装角色向剪辑的小红书原截图" width="205"></a>
+  <p><strong>02 · 古装角色向剪辑</strong></p>
+  <p>浏览 8,574<br>点赞 1,488 · 收藏 275 · 评论 102</p>
+  <p><a href="https://xhslink.cn/o/94eevYUvD7Q"><strong>观看原作品 ↗</strong></a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-**03 · 古装角色混剪**
-
-浏览 3,768 · 点赞 636 · 收藏 171 · 评论 56
-
-<a href="https://xhslink.cn/o/3aqaaGkUhTi">观看小红书原作品 ↗</a>
-
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.cn/o/3aqaaGkUhTi"><img src="images/work03.jpg" alt="古装角色混剪的小红书原截图" width="205"></a>
+  <p><strong>03 · 古装角色混剪</strong></p>
+  <p>浏览 3,768<br>点赞 636 · 收藏 171 · 评论 56</p>
+  <p><a href="https://xhslink.cn/o/3aqaaGkUhTi"><strong>观看原作品 ↗</strong></a></p>
 </td>
-<td width="50%" valign="top">
-
-**04 · 角色趣味剪辑**
-
-浏览约 9.5 万 · 点赞 2,727 · 收藏 244 · 评论 62
-
-<a href="https://xhslink.cn/o/4AGNNTR42d1">观看小红书原作品 ↗</a>
-
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.cn/o/4AGNNTR42d1"><img src="images/work04.jpg" alt="角色趣味剪辑的小红书原截图" width="205"></a>
+  <p><strong>04 · 角色趣味剪辑</strong></p>
+  <p>浏览 约 9.5 万<br>点赞 2,727 · 收藏 244 · 评论 62</p>
+  <p><a href="https://xhslink.cn/o/4AGNNTR42d1"><strong>观看原作品 ↗</strong></a></p>
 </td>
 </tr>
 </table>
