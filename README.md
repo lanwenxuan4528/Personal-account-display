@@ -1,84 +1,152 @@
 <div align="center">
 
-# 音乐娱乐垂直领域｜个人账号运营实践
+# 音乐娱乐 · 个人账号运营实践
 
-**小红书个人兴趣账号 · 内容创作与用户互动观察**
+**PERSONAL SOCIAL MEDIA PORTFOLIO**
 
-[查看账号主页](https://xhslink.com/o/2IeSV4xaY8S) · [浏览代表作品](#02-代表作品)
+小红书｜垂直兴趣内容创作 · 作品数据观察 · 用户互动分析
+
+[**访问账号主页 ↗**](https://xhslink.com/o/2IeSV4xaY8S)　·　[**浏览精选作品 ↓**](#02--精选作品)
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="33%"><strong>904</strong><br><sub>账号粉丝</sub></td>
+<td align="center" width="34%"><strong>11.3 万</strong><br><sub>累计获赞与收藏</sub></td>
+<td align="center" width="33%"><strong>4 条</strong><br><sub>本页精选代表作品</sub></td>
+</tr>
+</table>
+
+<sub>指标来自已上传的账号主页截图；作品数据为截图时点数据，并非实时统计。</sub>
 
 </div>
 
-> **案例定位**：作为产品/产品运营岗位作品集的补充案例，展示音乐娱乐领域的内容创作实践、平台生态理解与用户反馈观察。此案例为个人兴趣账号实践，并非商业化账号运营项目。
+---
 
-## 01 账号概况
+## 01 · 案例概览
+
+> **项目定位**：个人音乐娱乐兴趣账号实践。围绕演唱会、艺人及影视角色相关内容进行素材筛选、视频剪辑与发布，通过真实作品和互动数据观察平台用户的内容偏好。
+>
+> **求职关联**：作为产品运营方向的辅助案例，重点展示平台生态认知、用户兴趣理解及数据观察能力，而非商业化增长项目。
+
+**账号信息**
+
+- **运营平台**：小红书
+- **账号领域**：音乐娱乐／演唱会／影视角色
+- **账号性质**：个人兴趣创作账号
+- **可验证材料**：[账号主页](https://xhslink.com/o/2IeSV4xaY8S) · [账号及数据截图](#04--数据来源与截图)
+
+## 02 · 精选作品
+
+<sub>点击作品截图或下方链接即可跳转至小红书观看原视频。作品顺序与文件 work01–work04 对应。</sub>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-  <img src="images/profile.jpg" alt="小红书账号主页截图" width="255">
-  <p><sub>账号主页截图</sub></p>
+  <a href="https://xhslink.com/o/7faZ6lq1fUc"><img src="images/work01.jpg" alt="演唱会现场记录的真实小红书截图，点击观看" width="195"></a>
+  <h4>01 · 演唱会现场记录</h4>
+  <sub>现场氛围 · 演唱会</sub>
+  <p><strong>❤ 3,493</strong> 点赞　·　<strong>☆ 415</strong> 收藏<br>浏览 约 1.9 万　·　评论 33</p>
+  <a href="https://xhslink.com/o/7faZ6lq1fUc"><strong>观看原作品 ↗</strong></a>
 </td>
 <td width="50%" align="center" valign="top">
-  <img src="images/account-data.jpg" alt="小红书账号数据截图" width="255">
-  <p><sub>账号数据截图</sub></p>
+  <a href="https://xhslink.cn/o/94eevYUvD7Q"><img src="images/work02.jpg" alt="古装角色向剪辑的真实小红书截图，点击观看" width="195"></a>
+  <h4>02 · 古装角色向剪辑</h4>
+  <sub>人物表达 · 角色片段</sub>
+  <p><strong>❤ 1,488</strong> 点赞　·　<strong>☆ 275</strong> 收藏<br>浏览 8,574　·　评论 102</p>
+  <a href="https://xhslink.cn/o/94eevYUvD7Q"><strong>观看原作品 ↗</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.cn/o/3aqaaGkUhTi"><img src="images/work03.jpg" alt="古装角色混剪的真实小红书截图，点击观看" width="195"></a>
+  <h4>03 · 古装角色混剪</h4>
+  <sub>角色混剪 · 纪念主题</sub>
+  <p><strong>❤ 636</strong> 点赞　·　<strong>☆ 171</strong> 收藏<br>浏览 3,768　·　评论 56</p>
+  <a href="https://xhslink.cn/o/3aqaaGkUhTi"><strong>观看原作品 ↗</strong></a>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://xhslink.cn/o/4AGNNTR42d1"><img src="images/work04.jpg" alt="角色趣味剪辑的真实小红书截图，点击观看" width="195"></a>
+  <h4>04 · 角色趣味剪辑</h4>
+  <sub>剧情亮点 · 趣味片段</sub>
+  <p><strong>❤ 2,727</strong> 点赞　·　<strong>☆ 244</strong> 收藏<br>浏览 约 9.5 万　·　评论 62</p>
+  <a href="https://xhslink.cn/o/4AGNNTR42d1"><strong>观看原作品 ↗</strong></a>
 </td>
 </tr>
 </table>
 
-- **平台**：小红书
-- **账号性质**：个人兴趣账号
-- **创作领域**：音乐娱乐、艺人相关内容及视频剪辑
-- **账号表现**：粉丝、互动等数据见上方真实截图
-- **账号入口**：[点击访问小红书账号](https://xhslink.com/o/2IeSV4xaY8S)
+> 部分小红书短链接在电脑端可能提示使用手机或 App 打开。
 
-## 02 代表作品
+## 03 · 数据表现与运营观察
 
-精选 4 条实际发布的作品。**点击下方任一截图即可跳转到对应的小红书原作品**，查看视频内容及平台互动情况。
+### 代表作品表现
 
-<table>
-<tr>
-<td align="center" width="50%" valign="top">
-  <a href="https://xhslink.com/o/7faZ6lq1fUc"><img src="images/work01.jpg" alt="代表作品 1 的截图" width="245"></a>
-  <p><strong>代表作品 01</strong><br><a href="https://xhslink.com/o/7faZ6lq1fUc">点击查看小红书原作品</a></p>
-</td>
-<td align="center" width="50%" valign="top">
-  <a href="https://xhslink.cn/o/94eevYUvD7Q"><img src="images/work02.jpg" alt="代表作品 2 的截图" width="245"></a>
-  <p><strong>代表作品 02</strong><br><a href="https://xhslink.cn/o/94eevYUvD7Q">点击查看小红书原作品</a></p>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%" valign="top">
-  <a href="https://xhslink.cn/o/3aqaaGkUhTi"><img src="images/work03.jpg" alt="代表作品 3 的截图" width="245"></a>
-  <p><strong>代表作品 03</strong><br><a href="https://xhslink.cn/o/3aqaaGkUhTi">点击查看小红书原作品</a></p>
-</td>
-<td align="center" width="50%" valign="top">
-  <a href="https://xhslink.cn/o/4AGNNTR42d1"><img src="images/work04.jpg" alt="代表作品 4 的截图" width="245"></a>
-  <p><strong>代表作品 04</strong><br><a href="https://xhslink.cn/o/4AGNNTR42d1">点击查看小红书原作品</a></p>
-</td>
-</tr>
-</table>
+| 作品 | 浏览量（截图） | 点赞 | 收藏 | 评论 | 收藏／点赞 |
+|:--|--:|--:|--:|--:|--:|
+| 01 · 演唱会现场 | 约 1.9 万 | 3,493 | 415 | 33 | 11.9% |
+| 02 · 角色向剪辑 | 8,574 | 1,488 | 275 | 102 | 18.5% |
+| 03 · 古装角色混剪 | 3,768 | 636 | 171 | 56 | 26.9% |
+| 04 · 角色趣味剪辑 | 约 9.5 万 | 2,727 | 244 | 62 | 8.9% |
 
-> 提示：部分小红书分享链接可能要求在手机端或小红书 App 中打开。
+<sub>“收藏／点赞”仅为两项公开计数的比值，便于横向观察，**不是**平台定义的转化率；浏览量采用截图显示的近似值（如 1.9 万、9.5 万）。</sub>
 
-## 03 实践内容
+### 从这四条作品中观察到什么？
 
-| 环节 | 个人实践 |
-| --- | --- |
-| 内容选题 | 围绕音乐娱乐领域和个人关注的内容主题进行创作 |
-| 素材整理 | 筛选、整理视频素材，完成基础内容组织 |
-| 内容制作 | 通过视频剪辑与后期编辑形成可发布作品 |
-| 发布与反馈 | 在小红书发布作品，观察点赞、收藏、评论等用户互动表现 |
+**① 浏览量与点赞量并不完全同步。** 作品 04 的截图显示约 9.5 万次浏览，在四条中最高；但其点赞数低于作品 01（3,493）。这说明单看曝光或浏览量，不足以代表所有互动表现。
 
-## 04 与产品运营岗位的关联
+**② 不同内容的收藏相对表现存在差异。** 作品 03 的收藏／点赞比值约 26.9%，高于其余三条；值得进一步结合内容类型、发布时间及评论反馈判断原因，不能仅凭比值认定某种剪辑形式更受欢迎。
 
-这段实践主要作为以下能力的辅助证明：
+**③ 评论可作为定性反馈入口。** 四条作品中，作品 02 的评论数为 102，最高。后续可以对评论主题进行简单归类，例如内容共鸣、角色讨论和剪辑反馈，再判断是否存在可用于后续选题的真实需求。
 
-- **用户兴趣理解**：从音乐娱乐垂直领域的内容消费和互动反馈中观察用户关注点。
-- **平台生态认知**：熟悉内容发布、展示及点赞、收藏、评论等互动机制。
-- **内容与数据意识**：以实际发布作品及其互动表现为依据，理解不同内容的传播反馈。
+### 近 30 天账号数据
 
-**说明**：本案例仅呈现真实个人创作及账号成果，不将其包装成投流、增长实验、商业化运营或专业用户研究项目。
+上传的数据中心截图中，统计周期为 **11 月 8 日—12 月 7 日**，数据显示：
+
+| 指标 | 截图数据 |
+|:--|--:|
+| 曝光数 | 约 3 万 |
+| 观看数 | 6,022 |
+| 封面点击率 | 16.8% |
+| 平均观看时长 | 14.7 秒 |
+| 视频完播率 | 17.4% |
+| 首页推荐观看来源 | 39% |
+| 搜索观看来源 | 33% |
+| 视频推荐观看来源 | 17% |
+
+**初步观察**：首页推荐与搜索合计占观看来源的 **72%**，反映这段时间的观看较多来自推荐和主动搜索两个入口。这是单一周期的描述性结果，尚不能据此认定搜索优化或推荐策略的因果效果。
+
+## 04 · 数据来源与截图
+
+<details>
+<summary><strong>展开查看账号主页及数据中心原始截图</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="images/profile.jpg" alt="个人小红书账号主页，显示粉丝与累计获赞收藏" width="300">
+</p>
+
+<p align="center">
+  <img src="images/account-data.jpg" alt="小红书数据中心近30天数据截图" width="370">
+</p>
+
+</details>
+
+## 05 · 个人实践与产品运营关联
+
+| 实践环节 | 能力与经验 |
+|:--|:--|
+| 选题与内容组织 | 从音乐娱乐相关兴趣点出发，选择主题并组织视频素材 |
+| 内容制作与交付 | 完成视频剪辑、编辑和发布，积累从内容构思到上线的执行经验 |
+| 平台功能理解 | 实际使用作品发布、合集、搜索及互动功能，熟悉内容消费链路 |
+| 数据观察 | 结合浏览、点赞、收藏、评论及来源渠道，初步比较内容表现 |
+| 后续可提升方向 | 对评论反馈进行分类，并记录不同选题的发布时间、内容形式和表现数据，形成可复查的小型复盘 |
 
 ---
 
-<sub>全部图片为本仓库上传的账号及作品截图；原作品可通过上述小红书链接访问。相关页面和互动数据可能随时间变化。</sub>
+<div align="center">
+
+<sub>个人真实账号实践 · 截图与数据仅代表采集时点 · 页面中的原作品链接指向小红书</sub>
+
+</div>
