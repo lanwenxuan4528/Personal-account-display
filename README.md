@@ -43,9 +43,28 @@
 
 精选 4 条已发布作品。以下采用手机界面效果展示原始小红书截图，保留作品画面及平台互动数据。
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-work-gallery.webp" alt="四条小红书代表作品的手机界面展示" width="520">
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="images/work01.jpg" alt="作品01：演唱会现场记录" width="190">
+<br><strong>01 · 演唱会现场记录</strong>
+</td>
+<td align="center" width="50%">
+<img src="images/work02.jpg" alt="作品02：古装角色向剪辑" width="190">
+<br><strong>02 · 古装角色向剪辑</strong>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="images/work03.jpg" alt="作品03：古装角色混剪" width="190">
+<br><strong>03 · 古装角色混剪</strong>
+</td>
+<td align="center" width="50%">
+<img src="images/work04.jpg" alt="作品04：角色趣味剪辑" width="190">
+<br><strong>04 · 角色趣味剪辑</strong>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
