@@ -44,7 +44,7 @@
 精选 4 条已发布作品。以下采用手机界面效果展示原始小红书截图，保留作品画面及平台互动数据。
 
 <p align="center">
-<img src="images/phone-work-gallery.webp" alt="四条小红书代表作品的手机界面展示" width="520">
+<img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-work-gallery.webp" alt="四条小红书代表作品的手机界面展示" width="520">
 </p>
 
 <table>
@@ -116,7 +116,7 @@
 
 </td>
 <td width="45%" align="center" valign="middle">
-<img src="images/phone-account-data.webp" alt="账号数据中心核心指标与观看来源截图节选" width="210">
+<img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-account-data.webp" alt="账号数据中心核心指标与观看来源截图节选" width="210">
 <br><sub>数据中心截图节选</sub>
 </td>
 </tr>
